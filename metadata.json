@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Hair & Beauty",
+  "description": "Luxury hair salon, runway styling studio, and online appointment booking experience inspired by premier Indian salon ateliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
